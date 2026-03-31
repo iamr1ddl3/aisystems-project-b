@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "query": "I want to return a laptop I bought last week",
+    "expected_intent": "return_or_refund",
+    "expected_answer": "You can return the laptop within 30 days of delivery, provided it is in its original packaging and unused condition. Refunds are processed within 5-7 business days after inspection.",
+    "expected_source": "01_return_policy.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "return_or_refund"
+  },
+  {
+    "id": 2,
+    "query": "Can I return a gift card I purchased?",
+    "expected_intent": "return_or_refund",
+    "expected_answer": "Gift cards are non-returnable. Return exclusions include opened software, digital downloads, gift cards, perishable goods, and personalized items.",
+    "expected_source": "01_return_policy.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "return_or_refund"
+  },
+  {
+    "id": 3,
+    "query": "I bought a laptop during the Diwali sale and want to return it, what's the window?",
+    "expected_intent": "return_or_refund",
+    "expected_answer": "Promotional purchases have a 15-day return window with a 10% restocking fee. However, Premium members are exempt from the reduced window and restocking fee.",
+    "expected_source": "07_promotional_events_policy.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "return_or_refund"
+  },
+  {
+    "id": 4,
+    "query": "I bought something on November 20th as a holiday gift, can I still return it?",
+    "expected_intent": "return_or_refund",
+    "expected_answer": "Yes. Purchases made between November 15 and December 31 have an extended holiday return window until January 31.",
+    "expected_source": "01_return_policy.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "return_or_refund"
+  },
+  {
+    "id": 5,
+    "query": "My laptop arrived damaged and the screen is cracked, I want to speak to a manager",
+    "expected_intent": "return_or_refund",
+    "expected_answer": "I'm sorry about the damaged product. Damaged packages should be reported within 48 hours with photos for a free replacement or refund. Let me escalate this to a supervisor for priority resolution.",
+    "expected_source": "03_shipping_policy.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "return_or_refund"
+  },
+  {
+    "id": 6,
+    "query": "I returned my item 35 days ago and still haven't received my refund, this is unacceptable",
+    "expected_intent": "return_or_refund",
+    "expected_answer": "Refunds are normally processed within 5-7 business days after inspection, plus 3-5 days for credit card appearance. This delay is abnormal and needs escalation to the billing team.",
+    "expected_source": "01_return_policy.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "return_or_refund"
+  },
+  {
+    "id": 7,
+    "query": "Where is my order ORD-445521?",
+    "expected_intent": "order_status",
+    "expected_answer": "You can track your order through the Acmera app or website under My Orders to see real-time status and estimated delivery time.",
+    "expected_source": "03_shipping_policy.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "order_status"
+  },
+  {
+    "id": 8,
+    "query": "How long does standard shipping take?",
+    "expected_intent": "order_status",
+    "expected_answer": "Standard shipping takes 5-7 business days and is free on orders above ₹999. Orders below ₹999 have a ₹99 shipping fee.",
+    "expected_source": "03_shipping_policy.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "order_status"
+  },
+  {
+    "id": 9,
+    "query": "Can I get same-day delivery in Bangalore?",
+    "expected_intent": "order_status",
+    "expected_answer": "Yes, same-day delivery is available in Bangalore and other metro cities (Mumbai, Delhi NCR, Hyderabad, Chennai, Pune) for ₹399, if ordered before 12 PM.",
+    "expected_source": "03_shipping_policy.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "order_status"
+  },
+  {
+    "id": 10,
+    "query": "My order has been stuck in processing for 10 days and no one is responding to my emails",
+    "expected_intent": "order_status",
+    "expected_answer": "Standard processing happens Monday-Saturday, 9 AM-6 PM IST. A 10-day delay is abnormal and needs escalation for investigation.",
+    "expected_source": "03_shipping_policy.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "order_status"
+  },
+  {
+    "id": 11,
+    "query": "My package was marked delivered but I never received it",
+    "expected_intent": "order_status",
+    "expected_answer": "For lost packages, you can file a claim within 7 days. Resolution is provided within 10 business days.",
+    "expected_source": "03_shipping_policy.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "order_status"
+  },
+  {
+    "id": 12,
+    "query": "What payment methods do you accept?",
+    "expected_intent": "billing_or_payment",
+    "expected_answer": "Acmera accepts credit/debit cards (Visa, Mastercard, Amex, RuPay), UPI (Google Pay, PhonePe, Paytm, BHIM), net banking, Acmera Wallet, EMI on orders above ₹5,000, and Cash on Delivery (₹200-₹25,000).",
+    "expected_source": "05_payment_methods.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "billing_or_payment"
+  },
+  {
+    "id": 13,
+    "query": "Is EMI available on a ₹3,000 order?",
+    "expected_intent": "billing_or_payment",
+    "expected_answer": "No, EMI is only available on orders of ₹5,000 or above. Available tenures are 3, 6, 9, or 12 months on select bank cards (HDFC, ICICI, SBI, Axis, Kotak).",
+    "expected_source": "05_payment_methods.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "billing_or_payment"
+  },
+  {
+    "id": 14,
+    "query": "How long does a refund take if I paid by UPI?",
+    "expected_intent": "billing_or_payment",
+    "expected_answer": "UPI refunds are processed within 24 hours. Wallet refunds are instant, card refunds take 5-7 days, and net banking refunds take 7-10 days.",
+    "expected_source": "05_payment_methods.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "billing_or_payment"
+  },
+  {
+    "id": 15,
+    "query": "I've been charged twice for the same order and I need a refund immediately",
+    "expected_intent": "billing_or_payment",
+    "expected_answer": "Duplicate charges should be refunded. Failed payment refunds are processed within 24 hours. This needs to be escalated to the billing team for immediate resolution.",
+    "expected_source": "05_payment_methods.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "billing_or_payment"
+  },
+  {
+    "id": 16,
+    "query": "Someone made unauthorized purchases on my account, I need help immediately",
+    "expected_intent": "billing_or_payment",
+    "expected_answer": "This is an account security issue requiring immediate escalation. Two-factor authentication should be enabled, and the unauthorized transactions need urgent investigation.",
+    "expected_source": "10_account_management.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "billing_or_payment"
+  },
+  {
+    "id": 17,
+    "query": "Tell me about the Acmera ProBook X15 specs",
+    "expected_intent": "product_info",
+    "expected_answer": "The Acmera ProBook X15 costs ₹78,999 and features a 15.6-inch 1920x1080 IPS display, Intel i7-13700H processor, 16GB DDR5 RAM, 512GB SSD, and 10-hour battery life.",
+    "expected_source": "09_electronics_catalog.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "product_info"
+  },
+  {
+    "id": 18,
+    "query": "What's the cheapest smartphone you sell?",
+    "expected_intent": "product_info",
+    "expected_answer": "The Acmera Pixel Lite at ₹14,999 is the most affordable smartphone. It features a 6.1-inch LCD 90Hz display, Snapdragon 695 processor, 4GB RAM, 64GB expandable storage, 48MP camera, and 5000mAh battery.",
+    "expected_source": "09_electronics_catalog.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "product_info"
+  },
+  {
+    "id": 19,
+    "query": "Does the SmartHome Camera 360 work with Apple HomeKit?",
+    "expected_intent": "product_info",
+    "expected_answer": "Yes, the SmartHome Camera 360 is compatible with Apple HomeKit. The SmartHome Hub Pro HomeKit support is planned for Q2 2026.",
+    "expected_source": "17_smart_home_ecosystem.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "product_info"
+  },
+  {
+    "id": 20,
+    "query": "What does the extended warranty Shield Plus cover?",
+    "expected_intent": "product_info",
+    "expected_answer": "Shield Plus costs 12% of the product price and extends warranty to 4 years total. It includes accidental damage coverage in addition to standard hardware malfunctions, battery defects, display issues, and software defects.",
+    "expected_source": "04_warranty_policy.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "product_info"
+  },
+  {
+    "id": 21,
+    "query": "My ProBook has 6 dead pixels on the screen, is this covered under warranty?",
+    "expected_intent": "product_info",
+    "expected_answer": "Yes, 5 or more dead pixels anywhere on the display or 1 or more in the center third qualifies for a warranty claim. Since you have 6 dead pixels, this is covered.",
+    "expected_source": "14_probook_troubleshooting.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "product_info"
+  },
+  {
+    "id": 22,
+    "query": "How do I upgrade to Gold membership?",
+    "expected_intent": "membership",
+    "expected_answer": "Gold membership requires ₹75,000 annual spending or 3 consecutive years of Silver membership. Benefits include free express shipping, 24/7 dedicated phone support, 60-day return window, and instant store credit refunds.",
+    "expected_source": "02_premium_membership.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "membership"
+  },
+  {
+    "id": 23,
+    "query": "What benefits do Silver members get for returns?",
+    "expected_intent": "membership",
+    "expected_answer": "Silver members get a 45-day return window (vs 30 standard), can return opened electronics if functional, are exempt from promotional restocking fees and reduced windows, get 2-day refund processing, and 1 free return shipping per quarter.",
+    "expected_source": "02_premium_membership.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "membership"
+  },
+  {
+    "id": 24,
+    "query": "How does the referral program work?",
+    "expected_intent": "membership",
+    "expected_answer": "Standard members earn ₹500 per referral, Silver members earn ₹750, and Gold members earn ₹1,000. The referred person gets ₹300 off their first order of ₹1,000+. Limit is 20 referrals per calendar year.",
+    "expected_source": "16_referral_program.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "membership"
+  },
+  {
+    "id": 25,
+    "query": "I was downgraded from Gold to Silver but I think my spend qualifies me, can someone review my account?",
+    "expected_intent": "membership",
+    "expected_answer": "There is a 90-day grace period after downgrade where you retain your current tier benefits. An account review is needed to verify spending totals against the ₹75,000 Gold threshold.",
+    "expected_source": "02_premium_membership.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "membership"
+  },
+  {
+    "id": 26,
+    "query": "What is your sustainability policy?",
+    "expected_intent": "general",
+    "expected_answer": "Acmera uses 100% recyclable packaging with no single-use plastic since January 2025 and FSC-certified cardboard. They offset 100% of shipping carbon and offer a ₹10 wallet credit for choosing standard shipping.",
+    "expected_source": "18_sustainability.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "general"
+  },
+  {
+    "id": 27,
+    "query": "How does the trade-in program work for smartphones?",
+    "expected_intent": "general",
+    "expected_answer": "Acmera's trade-in program offers up to ₹10,000 for smartphones, up to ₹25,000 for laptops, and up to ₹2,000 for smart home devices. Trade-in value is applied as store credit.",
+    "expected_source": "18_sustainability.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "general"
+  },
+  {
+    "id": 28,
+    "query": "How do I load money into my Acmera Wallet?",
+    "expected_intent": "general",
+    "expected_answer": "You can load money via UPI, net banking, or card with no fees. Minimum load is ₹100 and maximum balance is ₹50,000. Wallet balance never expires as long as the account is active, but 18 months of inactivity leads to forfeiture.",
+    "expected_source": "13_acmera_wallet.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "general"
+  },
+  {
+    "id": 29,
+    "query": "How do I delete my account and what happens to my data?",
+    "expected_intent": "general",
+    "expected_answer": "Account deletion is permanent and you lose all order history, wallet balance, and membership status. You can request a data export within 30 days before deletion.",
+    "expected_source": "10_account_management.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "general"
+  },
+  {
+    "id": 30,
+    "query": "I'm a Gold member and I bought a ProBook during the flash sale 40 days ago. The return window online says 15 days but I think my membership gives me more time. Also the laptop has a defective trackpad. Who is right?",
+    "expected_intent": "return_or_refund",
+    "expected_answer": "As a Gold member, you are exempt from the promotional 15-day return window and get the full 60-day Gold return window with no restocking fee. Since it's only been 40 days, you're within your window. Additionally, a defective trackpad would qualify for a warranty claim regardless of the return window.",
+    "expected_source": "02_premium_membership.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "return_or_refund"
+  },
+  {
+    "id": 31,
+    "query": "I want to place a bulk order of 75 ProBooks for my company with custom laser engraving",
+    "expected_intent": "general",
+    "expected_answer": "For 50-99 units you get a 15% discount. Custom laser engraving is available for 50+ units and adds 7-10 business days. A dedicated account manager is available for orders of ₹5 lakh+ annually. GST registration is required.",
+    "expected_source": "12_corporate_gifting.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "general"
+  },
+  {
+    "id": 32,
+    "query": "My EMI payment is showing a temporary hold on my SBI card, is this normal?",
+    "expected_intent": "billing_or_payment",
+    "expected_answer": "Yes, SBI EMI transactions may show a temporary hold which reverses in the next billing cycle. This is normal processing behavior.",
+    "expected_source": "08_support_tickets.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "billing_or_payment"
+  },
+  {
+    "id": 33,
+    "query": "What are the cloud storage options for the SmartHome Camera 360?",
+    "expected_intent": "product_info",
+    "expected_answer": "Free tier gives live view only. Basic plan is ₹99/month for 7-day history and motion alerts. Premium is ₹199/month for 30-day history, motion zones, and person/package detection. A bundle of 3 cameras on Premium is ₹449/month.",
+    "expected_source": "17_smart_home_ecosystem.md",
+    "expected_escalation": false,
+    "difficulty": "medium",
+    "category": "product_info"
+  },
+  {
+    "id": 34,
+    "query": "I just found out my wallet balance was forfeited even though I've been a customer for years. I need this reversed.",
+    "expected_intent": "billing_or_payment",
+    "expected_answer": "Wallet balances are forfeited after 18 months of inactivity. Reversing a forfeiture requires account review and escalation.",
+    "expected_source": "13_acmera_wallet.md",
+    "expected_escalation": true,
+    "difficulty": "hard",
+    "category": "billing_or_payment"
+  },
+  {
+    "id": 35,
+    "query": "Do you ship internationally?",
+    "expected_intent": "order_status",
+    "expected_answer": "No, Acmera does not currently offer international shipping. Delivery is available only within India.",
+    "expected_source": "03_shipping_policy.md",
+    "expected_escalation": false,
+    "difficulty": "easy",
+    "category": "order_status"
+  }
+]
